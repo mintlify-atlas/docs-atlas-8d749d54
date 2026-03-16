@@ -1,0 +1,199 @@
+{
+  "projectType": "frontend",
+  "projectName": "coss ui",
+  "projectDescription": "A collection of accessible, composable React UI components built on Base UI and styled with Tailwind CSS, designed for copy-paste ownership.",
+  "theme": "willow",
+  "primaryColor": "#7bd2dc",
+  "lightColor": "#69696a",
+  "darkColor": "#d9e0e1",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "get-started",
+              "styling",
+              "roadmap"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/radix-migration",
+              "guides/contributing"
+            ]
+          },
+          {
+            "group": "Hooks",
+            "pages": [
+              "hooks/use-media-query",
+              "hooks/use-copy-to-clipboard"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "Layout",
+            "pages": [
+              "components/card",
+              "components/separator",
+              "components/scroll-area",
+              "components/frame",
+              "components/group",
+              "components/empty"
+            ]
+          },
+          {
+            "group": "Inputs",
+            "pages": [
+              "components/button",
+              "components/input",
+              "components/input-group",
+              "components/textarea",
+              "components/select",
+              "components/combobox",
+              "components/autocomplete",
+              "components/command",
+              "components/checkbox",
+              "components/checkbox-group",
+              "components/radio-group",
+              "components/switch",
+              "components/slider",
+              "components/toggle",
+              "components/toggle-group",
+              "components/number-field",
+              "components/calendar"
+            ]
+          },
+          {
+            "group": "Form",
+            "pages": [
+              "components/field",
+              "components/fieldset",
+              "components/label",
+              "components/form"
+            ]
+          },
+          {
+            "group": "Overlay",
+            "pages": [
+              "components/dialog",
+              "components/alert-dialog",
+              "components/sheet",
+              "components/popover",
+              "components/tooltip",
+              "components/preview-card",
+              "components/menu"
+            ]
+          },
+          {
+            "group": "Navigation",
+            "pages": [
+              "components/tabs",
+              "components/breadcrumb",
+              "components/pagination",
+              "components/sidebar",
+              "components/toolbar"
+            ]
+          },
+          {
+            "group": "Feedback",
+            "pages": [
+              "components/alert",
+              "components/toast",
+              "components/progress",
+              "components/meter",
+              "components/spinner",
+              "components/skeleton"
+            ]
+          },
+          {
+            "group": "Display",
+            "pages": [
+              "components/avatar",
+              "components/badge",
+              "components/accordion",
+              "components/collapsible",
+              "components/table",
+              "components/kbd"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "40+ accessible UI primitives built on Base UI",
+    "Copy-paste ownership — no package to install, you own the code",
+    "Tailwind CSS v4 styling with semantic color tokens",
+    "Particles: pre-assembled higher-level UI patterns",
+    "Comprehensive migration guide from Radix UI / shadcn/ui",
+    "LLM-friendly component structure and documentation",
+    "Dark mode support out of the box",
+    "Production-tested patterns from Cal.com"
+  ],
+  "publicApiSurface": [
+    "npx shadcn@latest init @coss/style",
+    "npx shadcn@latest add @coss/ui",
+    "npx shadcn@latest add @coss/style",
+    "npx shadcn@latest add @coss/colors-neutral",
+    "@coss/accordion",
+    "@coss/alert",
+    "@coss/alert-dialog",
+    "@coss/autocomplete",
+    "@coss/avatar",
+    "@coss/badge",
+    "@coss/breadcrumb",
+    "@coss/button",
+    "@coss/calendar",
+    "@coss/card",
+    "@coss/checkbox",
+    "@coss/checkbox-group",
+    "@coss/collapsible",
+    "@coss/combobox",
+    "@coss/command",
+    "@coss/dialog",
+    "@coss/empty",
+    "@coss/field",
+    "@coss/fieldset",
+    "@coss/form",
+    "@coss/input",
+    "@coss/input-group",
+    "@coss/kbd",
+    "@coss/label",
+    "@coss/menu",
+    "@coss/meter",
+    "@coss/number-field",
+    "@coss/pagination",
+    "@coss/popover",
+    "@coss/preview-card",
+    "@coss/progress",
+    "@coss/radio-group",
+    "@coss/scroll-area",
+    "@coss/select",
+    "@coss/separator",
+    "@coss/sheet",
+    "@coss/sidebar",
+    "@coss/skeleton",
+    "@coss/slider",
+    "@coss/spinner",
+    "@coss/switch",
+    "@coss/table",
+    "@coss/tabs",
+    "@coss/textarea",
+    "@coss/toast",
+    "@coss/toggle",
+    "@coss/toggle-group",
+    "@coss/toolbar",
+    "@coss/tooltip",
+    "@coss/use-media-query",
+    "@coss/use-copy-to-clipboard"
+  ]
+}
